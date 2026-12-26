@@ -1,5 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1000" height="300" viewBox="0 0 1000 300" role="img" aria-labelledby="bannerDarkTitle bannerDarkDesc">
-  <title id="bannerDarkTitle">Ethan Théodore Fonobor Kambou</title>
+  <title id="bannerDarkTitle">Ethan Théodore Kambou</title>
   <desc id="bannerDarkDesc">Software Engineer, Dakar, @Than70. Quiet architecture, deliberate craft.</desc>
   <rect width="1000" height="300" fill="#110B0F"/>
 
@@ -14,7 +14,7 @@
   </g>
 
   <text x="72" y="108" fill="#D45B96" font-family="Georgia, 'Times New Roman', serif" font-size="13" letter-spacing="3.2">PROFILE</text>
-  <text x="72" y="156" fill="#F5EDF1" font-family="Georgia, 'Times New Roman', serif" font-size="32">Ethan Théodore Fonobor Kambou</text>
+  <text x="72" y="156" fill="#F5EDF1" font-family="Georgia, 'Times New Roman', serif" font-size="32">Ethan Théodore Kambou</text>
   <text x="72" y="190" fill="#C9B4BE" font-family="Segoe UI, Ubuntu, Cantarell, Noto Sans, Helvetica, Arial, sans-serif" font-size="13" letter-spacing="1.6">SOFTWARE ENGINEER  ·  DAKAR  ·  @THAN70</text>
   <path d="M72 214 H248" stroke="#4A253A" stroke-width="1"/>
   <text x="72" y="246" fill="#F5EDF1" font-family="Georgia, 'Times New Roman', serif" font-size="15" font-style="italic">Quiet architecture, deliberate craft — building software meant to endure.</text>

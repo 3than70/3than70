@@ -1,0 +1,72 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="100%" height="292" viewBox="0 0 1000 292" role="img" aria-labelledby="buildTitle buildDesc">
+  <title id="buildTitle">Currently building — private repositories</title>
+  <desc id="buildDesc">SkyLou with Hopecky, IMarketplace, and Panelkin. All private and in progress.</desc>
+  <defs>
+    <linearGradient id="buildBg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#0D1117"/>
+      <stop offset="100%" stop-color="#161B22"/>
+    </linearGradient>
+    <linearGradient id="cardAccent" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#9F005A"/>
+      <stop offset="100%" stop-color="#FF5CA8"/>
+    </linearGradient>
+    <pattern id="buildGrid" width="24" height="24" patternUnits="userSpaceOnUse">
+      <path d="M 24 0 L 0 0 0 24" fill="none" stroke="#21262D" stroke-width="1"/>
+    </pattern>
+    <clipPath id="buildClip">
+      <rect x="0" y="0" width="1000" height="292" rx="14"/>
+    </clipPath>
+  </defs>
+
+  <g clip-path="url(#buildClip)">
+    <rect width="1000" height="292" fill="url(#buildBg)"/>
+    <rect width="1000" height="292" fill="url(#buildGrid)" opacity="0.4"/>
+    <rect x="0" y="0" width="1000" height="4" fill="url(#cardAccent)"/>
+
+    <text x="28" y="36" fill="#FF5CA8" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, Liberation Mono, monospace" font-size="12" letter-spacing="2">CURRENTLY BUILDING</text>
+    <text x="250" y="36" fill="#8B949E" font-family="Segoe UI, Ubuntu, Cantarell, Noto Sans, Helvetica, Arial, sans-serif" font-size="12">Private repositories  ·  source stays closed</text>
+
+    <!-- Card 1: SkyLou -->
+    <g>
+      <rect x="24" y="54" width="308" height="214" rx="12" fill="#0D1117" stroke="#30363D" stroke-width="1.2"/>
+      <rect x="24" y="54" width="308" height="5" rx="2" fill="url(#cardAccent)"/>
+      <text x="44" y="86" fill="#FF5CA8" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, Liberation Mono, monospace" font-size="11" letter-spacing="1.6">01  ·  HOPECKY</text>
+      <text x="44" y="116" fill="#F0F6FC" font-family="Segoe UI, Ubuntu, Cantarell, Noto Sans, Helvetica, Arial, sans-serif" font-size="24" font-weight="700">SkyLou</text>
+      <text x="44" y="138" fill="#D91E7A" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, Liberation Mono, monospace" font-size="12">skylou.fr</text>
+      <text x="44" y="166" fill="#C9D1D9" font-family="Segoe UI, Ubuntu, Cantarell, Noto Sans, Helvetica, Arial, sans-serif" font-size="13">Automated unpaid invoice</text>
+      <text x="44" y="184" fill="#C9D1D9" font-family="Segoe UI, Ubuntu, Cantarell, Noto Sans, Helvetica, Arial, sans-serif" font-size="13">follow-ups for SMBs, with a</text>
+      <text x="44" y="202" fill="#C9D1D9" font-family="Segoe UI, Ubuntu, Cantarell, Noto Sans, Helvetica, Arial, sans-serif" font-size="13">roadmap to accounting software.</text>
+      <rect x="44" y="222" width="176" height="26" rx="13" fill="#161B22" stroke="#9F005A" stroke-width="1.1"/>
+      <text x="56" y="239" fill="#FF5CA8" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, Liberation Mono, monospace" font-size="10" font-weight="700">PRIVATE · IN PROGRESS</text>
+    </g>
+
+    <!-- Card 2: IMarketplace -->
+    <g>
+      <rect x="346" y="54" width="308" height="214" rx="12" fill="#0D1117" stroke="#30363D" stroke-width="1.2"/>
+      <rect x="346" y="54" width="308" height="5" rx="2" fill="url(#cardAccent)"/>
+      <text x="366" y="86" fill="#FF5CA8" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, Liberation Mono, monospace" font-size="11" letter-spacing="1.6">02  ·  STARTUP</text>
+      <text x="366" y="116" fill="#F0F6FC" font-family="Segoe UI, Ubuntu, Cantarell, Noto Sans, Helvetica, Arial, sans-serif" font-size="24" font-weight="700">IMarketplace</text>
+      <text x="366" y="138" fill="#D91E7A" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, Liberation Mono, monospace" font-size="12">Python</text>
+      <text x="366" y="166" fill="#C9D1D9" font-family="Segoe UI, Ubuntu, Cantarell, Noto Sans, Helvetica, Arial, sans-serif" font-size="13">AI-agent-assisted negotiation</text>
+      <text x="366" y="184" fill="#C9D1D9" font-family="Segoe UI, Ubuntu, Cantarell, Noto Sans, Helvetica, Arial, sans-serif" font-size="13">on marketplaces. Personal</text>
+      <text x="366" y="202" fill="#C9D1D9" font-family="Segoe UI, Ubuntu, Cantarell, Noto Sans, Helvetica, Arial, sans-serif" font-size="13">startup project.</text>
+      <rect x="366" y="222" width="176" height="26" rx="13" fill="#161B22" stroke="#9F005A" stroke-width="1.1"/>
+      <text x="378" y="239" fill="#FF5CA8" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, Liberation Mono, monospace" font-size="10" font-weight="700">PRIVATE · IN PROGRESS</text>
+    </g>
+
+    <!-- Card 3: Panelkin -->
+    <g>
+      <rect x="668" y="54" width="308" height="214" rx="12" fill="#0D1117" stroke="#30363D" stroke-width="1.2"/>
+      <rect x="668" y="54" width="308" height="5" rx="2" fill="url(#cardAccent)"/>
+      <text x="688" y="86" fill="#FF5CA8" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, Liberation Mono, monospace" font-size="11" letter-spacing="1.6">03  ·  COMMUNITY</text>
+      <text x="688" y="116" fill="#F0F6FC" font-family="Segoe UI, Ubuntu, Cantarell, Noto Sans, Helvetica, Arial, sans-serif" font-size="24" font-weight="700">Panelkin</text>
+      <text x="688" y="138" fill="#D91E7A" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, Liberation Mono, monospace" font-size="12">Rust</text>
+      <text x="688" y="166" fill="#C9D1D9" font-family="Segoe UI, Ubuntu, Cantarell, Noto Sans, Helvetica, Arial, sans-serif" font-size="13">Manga, comics, and movie</text>
+      <text x="688" y="184" fill="#C9D1D9" font-family="Segoe UI, Ubuntu, Cantarell, Noto Sans, Helvetica, Arial, sans-serif" font-size="13">theories, with a planned</text>
+      <text x="688" y="202" fill="#C9D1D9" font-family="Segoe UI, Ubuntu, Cantarell, Noto Sans, Helvetica, Arial, sans-serif" font-size="13">fan-art marketplace.</text>
+      <rect x="688" y="222" width="176" height="26" rx="13" fill="#161B22" stroke="#9F005A" stroke-width="1.1"/>
+      <text x="700" y="239" fill="#FF5CA8" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, Liberation Mono, monospace" font-size="10" font-weight="700">PRIVATE · IN PROGRESS</text>
+    </g>
+  </g>
+  <rect x="0.6" y="0.6" width="998.8" height="290.8" rx="14" fill="none" stroke="#30363D" stroke-width="1.2"/>
+</svg>

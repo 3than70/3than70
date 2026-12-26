@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="48" viewBox="0 0 1000 48" role="img" aria-labelledby="footerLightTitle">
+  <title id="footerLightTitle">A quiet magenta horizon</title>
+  <rect width="1000" height="48" fill="#FAF7F9"/>
+  <path d="M80 24 H468" stroke="#EAD8E2" stroke-width="1"/>
+  <path d="M532 24 H920" stroke="#EAD8E2" stroke-width="1"/>
+  <path d="M484 24 C 492 16, 508 16, 516 24 C 508 32, 492 32, 484 24 Z" fill="none" stroke="#9F005A" stroke-width="0.9"/>
+  <circle cx="500" cy="24" r="1.8" fill="#9F005A"/>
+</svg>
